@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1921 TILs and counting..._
+_1922 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -806,6 +806,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Keyboard Shortcuts For Interesting With Text Areas](mac/keyboard-shortcuts-for-interacting-with-text-areas.md)
 - [Launch Some Confetti](mac/launch-some-confetti.md)
 - [List All The Say Voices](mac/list-all-the-say-voices.md)
+- [Lock Down SSH Connections To A Mac](mac/lock-down-ssh-connections-to-a-mac.md)
 - [Open Finder.app To Specific Directory](mac/open-finder-app-to-specific-directory.md)
 - [Prevent Sleep With The Caffeinate Command](mac/prevent-sleep-with-the-caffeinate-command.md)
 - [Quickly Type En Dashes And Em Dashes](mac/quickly-type-en-dashes-and-em-dashes.md)
