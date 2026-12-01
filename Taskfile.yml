@@ -16,9 +16,23 @@ tasks:
     silent: true
     cmds:
       - |
-        git log --diff-filter=A --name-only --pretty=format: -- '*/*.md' \
-          | grep -v '^$' \
-          | awk '!seen[$0]++'
+        git log --find-renames --diff-filter=AR --name-status --pretty=format: -- '*/*.md' \
+          | awk -F '\t' '
+              BEGIN {
+                files = "git ls-files -- \"*/*.md\""
+                while ((files | getline file) > 0) current[file] = file
+                close(files)
+              }
+              # Walk renames backwards so each TIL keeps its original place.
+              $1 ~ /^R[0-9]+$/ && $3 in current {
+                current[$2] = current[$3]
+                delete current[$3]
+              }
+              $1 == "A" && $2 in current {
+                print current[$2]
+                delete current[$2]
+              }
+            '
 
   browse:
     desc: Pick from 5 most recent TILs (fzf) and open in browser
