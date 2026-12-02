@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1922 TILs and counting..._
+_1923 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -2260,6 +2260,7 @@ If you've learned something here, support my efforts writing daily TILs by
 
 ### Zsh
 
+- [Apply Path Modifiers To Shell Parameter](zsh/apply-path-modifiers-to-shell-parameter.md)
 - [A Better Way To Reload ZSH Configuration](zsh/a-better-way-to-reload-zsh-configuration.md)
 - [Add To The Path Via Path Array](zsh/add-to-the-path-via-path-array.md)
 - [Create And Jump Into A Directory](zsh/create-and-jump-into-a-directory.md)
