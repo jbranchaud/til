@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1923 TILs and counting..._
+_1924 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -362,6 +362,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Amend Author Of Previous Commit](git/amend-author-of-previous-commit.md)
 - [Auto-Squash Those Fixup Commits](git/auto-squash-those-fixup-commits.md)
 - [Better Diffs With Delta](git/better-diffs-with-delta.md)
+- [Browse Working Copy Diff With Skepsis](git/browse-working-copy-diff-with-skepsis.md)
 - [Caching Credentials](git/caching-credentials.md)
 - [Change The Start Point Of A Branch](git/change-the-start-point-of-a-branch.md)
 - [Check How A File Is Being Ignored](git/check-how-a-file-is-being-ignored.md)
