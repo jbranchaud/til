@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1925 TILs and counting..._
+_1926 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -1729,6 +1729,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Add Default Task To List All Tasks](taskfile/add-default-task-to-list-all-tasks.md)
 - [Create Interactive Picker For Set Of Subtasks](taskfile/create-interactive-picker-for-set-of-subtasks.md)
 - [Create Tasks To Auto-Sync Notes](taskfile/create-tasks-to-auto-sync-notes.md)
+- [Grab Match Values From Wildcard Task Call](taskfile/grab-match-values-from-wildcard-task-call.md)
 - [Initialize New Taskfile For A Project](taskfile/initialize-new-taskfile-for-a-project.md)
 - [Run A Task If It Meets Criteria](taskfile/run-a-task-if-it-meets-criteria.md)
 
