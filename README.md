@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1926 TILs and counting..._
+_1927 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -1157,6 +1157,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Force Remaining Arguments To Be Named](python/force-remaining-arguments-to-be-named.md)
 - [Generate Sample PDFs With ReportLab](python/generate-sample-pdfs-with-reportlab.md)
 - [Get Absolute Seconds From `timedelta` Object](python/get-absolute-seconds-from-timedelta-object.md)
+- [Get Least Common Items In A List](python/get-least-common-items-in-a-list.md)
 - [Get Quotient And Remainder In One Operation](python/get-quotient-and-remainder-in-one-operation.md)
 - [Globally Install CLI Tool With UV](python/globally-install-cli-tool-with-uv.md)
 - [Initialize A PyTorch Tensor](python/initialize-a-pytorch-tensor.md)
