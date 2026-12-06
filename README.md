@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1927 TILs and counting..._
+_1928 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -1585,6 +1585,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Get The Names Of The Month](ruby/get-the-names-of-the-month.md)
 - [Get The Output Of Running A System Program](ruby/get-the-output-of-running-a-system-program.md)
 - [Get UTC Offset For Different Time Zones](ruby/get-utc-offset-for-different-time-zones.md)
+- [Give Hash A Non-Nil Default Value](ruby/give-hash-a-non-nil-default-value.md)
 - [Identify Outdated Gems](ruby/identify-outdated-gems.md)
 - [If You Detect None](ruby/if-you-detect-none.md)
 - [Iterate With An Offset Index](ruby/iterate-with-an-offset-index.md)
