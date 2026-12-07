@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1930 TILs and counting..._
+_1931 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -1816,6 +1816,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Check Connected Stripe Account Name](unix/check-connected-stripe-account-name.md)
 - [Check If A Port Is In Use](unix/check-if-a-port-is-in-use.md)
 - [Check If Command Is Executable Before Using](unix/check-if-command-is-executable-before-using.md)
+- [Check If File Exists And Is Non-Empty](unix/check-if-file-exists-and-is-non-empty.md)
 - [Check SSH Key Fingerprints Of Known Hosts](unix/check-ssh-key-fingerprints-of-known-hosts.md)
 - [Check The Current Working Directory](unix/check-the-current-working-directory.md)
 - [Check The Installed OpenSSL Version](unix/check-the-installed-openssl-version.md)
