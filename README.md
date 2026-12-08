@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1931 TILs and counting..._
+_1932 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -1196,6 +1196,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Turn Method Into Cached Property On Class Instance](python/turn-method-into-cached-property-on-class-instance.md)
 - [Use pipx To Install End User Apps](python/use-pipx-to-install-end-user-apps.md)
 - [Use `__post_init__` For `dataclass` Validations](python/use-post-init-for-dataclass-validations.md)
+- [Use Set Instead Of Dict For Presence Lookup](python/use-set-instead-of-dict-for-presence-lookup.md)
 - [Use Verbose Flag To Get More Diff](python/use-verbose-flag-to-get-more-diff.md)
 - [Validate Click Option With Callback](python/validate-click-option-with-callback.md)
 
