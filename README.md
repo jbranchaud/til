@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1933 TILs and counting..._
+_1934 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -965,6 +965,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Constructing A Range Of Dates](postgres/constructing-a-range-of-dates.md)
 - [Convert A String To A Timestamp](postgres/convert-a-string-to-a-timestamp.md)
 - [Count How Many Records There Are Of Each Type](postgres/count-how-many-records-there-are-of-each-type.md)
+- [Count Items In Zero-Length Array](postgres/count-items-in-zero-length-array.md)
 - [Count Records By Type](postgres/count-records-by-type.md)
 - [Count The Number Of Items In An Array](postgres/count-the-number-of-items-in-an-array.md)
 - [Count The Number Of Trues In An Aggregate Query](postgres/count-the-number-of-trues-in-an-aggregate-query.md)
