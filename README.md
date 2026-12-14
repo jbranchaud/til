@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1936 TILs and counting..._
+_1937 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -387,6 +387,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Count All Files Of Specific Type Tracked By Git](git/count-all-files-of-specific-type-tracked-by-git.md)
 - [Count Number Of Commits On A Branch](git/count-number-of-commits-on-a-branch.md)
 - [Create A New Branch With Git Switch](git/create-a-new-branch-with-git-switch.md)
+- [Create A Repo That Uses SHA-256 For Hashing](git/create-a-repo-that-uses-sha-256-for-hashing.md)
 - [Delete All Untracked Files](git/delete-all-untracked-files.md)
 - [Determine Absolute Path Of Top-Level Project Directory](git/determine-absolute-path-of-top-level-project-directory.md)
 - [Determine The Hash Id For A Blob](git/determine-the-hash-id-for-a-blob.md)
