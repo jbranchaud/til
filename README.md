@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1937 TILs and counting..._
+_1938 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -1156,6 +1156,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Dry Run Various uv Version Bumps](python/dry-run-various-uv-version-bumps.md)
 - [Dunder Methods](python/dunder-methods.md)
 - [Easy Key-Value Aggregates With defaultdict](python/easy-key-value-aggregates-with-defaultdict.md)
+- [Embed Nested Loops In Set Comprehension](python/embed-nested-loops-in-set-comprehension.md)
 - [Enable Pyright Type Checking In Cursor](python/enable-pyright-type-checking-in-cursor.md)
 - [Escape Curly Braces Within Formatted String](python/escape-curly-braces-within-formatted-string.md)
 - [Experiment With SQLite Queries In Memory](python/experiment-with-sqlite-queries-in-memory.md)
