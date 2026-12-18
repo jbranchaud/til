@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1939 TILs and counting..._
+_1940 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -275,6 +275,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Set Up Domain For Hatchbox Rails App](devops/set-up-domain-for-hatchbox-rails-app.md)
 - [SSH Into A Docker Container](devops/ssh-into-a-docker-container.md)
 - [SSL Certificates Can Cover Multiple Domains](devops/ssl-certificates-can-cover-multiple-domains.md)
+- [Trigger Render Deploy With Private URL Hook](devops/trigger-render-deploy-with-private-url-hook.md)
 - [Wipe A Heroku Postgres Database](devops/wipe-a-heroku-postgres-database.md)
 
 ### Docker
