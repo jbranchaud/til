@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1938 TILs and counting..._
+_1939 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -1327,6 +1327,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Parse Query Params From A URL](rails/parse-query-params-from-a-url.md)
 - [Parse Request Params In Rack::Attack Block](rails/parse-request-params-in-rack-attack-block.md)
 - [Perform SQL Explain With ActiveRecord](rails/perform-sql-explain-with-activerecord.md)
+- [Point Mailhog At Default SMTP Port](rails/point-mailhog-at-default-smtp-port.md)
 - [Polymorphic Path Helpers](rails/polymorphic-path-helpers.md)
 - [Prefer select_all Over execute For Read Queries](rails/prefer-select-all-over-execute-for-read-queries.md)
 - [Pretend Generations](rails/pretend-generations.md)
