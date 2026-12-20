@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1940 TILs and counting..._
+_1941 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -44,6 +44,7 @@ If you've learned something here, support my efforts writing daily TILs by
 * [Elixir](#elixir)
 * [Factorio](#factorio)
 * [Gatsby](#gatsby)
+* [Ghostty](#ghostty)
 * [Git](#git)
 * [GitHub](#github)
 * [GitHub Actions](#github-actions)
@@ -355,6 +356,10 @@ If you've learned something here, support my efforts writing daily TILs by
 ### Gatsby
 
 - [Add JavaScript To Body Of The Document](gatsby/add-javascript-to-body-of-the-document.md)
+
+### Ghostty
+
+- [Dim The Window When It Loses Focus](ghostty/dim-the-window-when-it-loses-focus.md)
 
 ### Git
 
