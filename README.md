@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1941 TILs and counting..._
+_1942 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -264,6 +264,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Connect To An RDS PostgreSQL Database](devops/connect-to-an-rds-postgresql-database.md)
 - [Connect To Hatchbox Rails Console](devops/connect-to-hatchbox-rails-console.md)
 - [Default Rails Deploy Script On Hatchbox](devops/default-rails-deploy-script-on-hatchbox.md)
+- [Deploy App Via Hatchbox CLI](devops/deploy-app-via-hatchbox-cli.md)
 - [Determine The IP Address Of A Domain](devops/determine-the-ip-address-of-a-domain.md)
 - [Hatchbox Exports Env Vars With asdf](devops/hatchbox-exports-env-vars-with-asdf.md)
 - [Path Of The Packets](devops/path-of-the-packets.md)
