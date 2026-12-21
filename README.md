@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1942 TILs and counting..._
+_1943 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -361,6 +361,7 @@ If you've learned something here, support my efforts writing daily TILs by
 ### Ghostty
 
 - [Dim The Window When It Loses Focus](ghostty/dim-the-window-when-it-loses-focus.md)
+- [Display A Cute Ghostty Animation](ghostty/display-a-cute-ghostty-animation.md)
 
 ### Git
 
