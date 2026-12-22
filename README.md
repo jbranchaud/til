@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1943 TILs and counting..._
+_1944 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -1626,6 +1626,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Mock Method Chain Calls With RSpec](ruby/mock-method-chain-calls-with-rspec.md)
 - [Mocking Requests With Partial URIs Using Regex](ruby/mocking-requests-with-partial-uris-using-regex.md)
 - [Multi-Line Comments](ruby/multi-line-comments.md)
+- [Multi-Line Expressions With Backslash Syntax](ruby/multi-line-expressions-with-backslash-syntax.md)
 - [Named Regex Captures Are Assigned To Variables](ruby/named-regex-captures-are-assigned-to-variables.md)
 - [Navigate Back In The Browser With Capybara](ruby/navigate-back-in-the-browser-with-capybara.md)
 - [Next And Previous Floats](ruby/next-and-previous-floats.md)
