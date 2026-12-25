@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1945 TILs and counting..._
+_1946 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -1370,6 +1370,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Schedule Sidekiq Jobs Out Into The Future](rails/schedule-sidekiq-jobs-out-into-the-future.md)
 - [Scope Records To A Lower Or Upper Bound](rails/scope-records-to-a-lower-or-upper-bound.md)
 - [Secure Passwords With Rails And Bcrypt](rails/secure-passwords-with-rails-and-bcrypt.md)
+- [Secure Secret Comparison That Prevents Timing Attacks](rails/secure-secret-comparison-that-prevents-timing-attacks.md)
 - [Select A Select By Selector](rails/select-a-select-by-selector.md)
 - [Select A Specific Rails Version To Install](rails/select-a-specific-rails-version-to-install.md)
 - [Select Value For SQL Counts](rails/select-value-for-sql-counts.md)
