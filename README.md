@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1946 TILs and counting..._
+_1947 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -612,6 +612,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Enable Keyboard Shortcuts In Gmail](internet/enable-keyboard-shortcuts-in-gmail.md)
 - [Exclude AI Overview From Google Search](internet/exclude-ai-overview-from-google-search.md)
 - [Exclude Whitespace Changes From GitHub Diffs](internet/exclude-whitespace-changes-from-github-diffs.md)
+- [Export Your Goodreads History](internet/export-your-goodreads-history.md)
 - [Figure Out Your Public IP Address](internet/figure-out-your-public-ip-address.md)
 - [Focus The URL Bar](internet/focus-the-url-bar.md)
 - [Get Random Images From Unsplash](internet/get-random-images-from-unsplash.md)
