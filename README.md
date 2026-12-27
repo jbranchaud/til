@@ -10,7 +10,7 @@ working across different projects via [VisualMode](https://www.visualmode.dev/).
 
 For a steady stream of TILs, [sign up for my newsletter](https://visualmode.kit.com/newsletter).
 
-_1947 TILs and counting..._
+_1948 TILs and counting..._
 
 See some of the other learning resources I work on:
 
@@ -1590,6 +1590,7 @@ If you've learned something here, support my efforts writing daily TILs by
 - [Extract Capture Group Matches With String Slices](ruby/extract-capture-group-matches-with-string-slices.md)
 - [FactoryGirl Sequences](ruby/factory-girl-sequences.md)
 - [Fail](ruby/fail.md)
+- [Fetch Multiple Values At Once From ENV](ruby/fetch-multiple-values-at-once-from-env.md)
 - [Fetch Warns About Superseding Block Argument](ruby/fetch-warns-about-superseding-block-argument.md)
 - [Filter By Type](ruby/filter-by-type.md)
 - [Find The Min And Max With A Single Call](ruby/find-the-min-and-max-with-a-single-call.md)
