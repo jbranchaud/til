@@ -14,5 +14,5 @@ quickly navigating to and editing, searching and replacing, or whatever.
 Once I've got the command how I like it, I can save and exit (`:wq`) and the
 updated command will be executed.
 
-This is similar to [the `fc` builtin](unix/fix-previous-command-with-fc.md),
+This is similar to [the `fc` builtin](../unix/fix-previous-command-with-fc.md),
 which also happens to be available for `zsh`.
